@@ -1,0 +1,252 @@
+/* =====================
+   Base & Variables
+   ===================== */
+:root {
+  --navy: #0F1B2D;
+  --navy-light: #1E3050;
+  --navy-dark: #080F1A;
+  --gold: #C9A84C;
+  --gold-light: #DFC078;
+  --cream: #F8F5EE;
+  --cream-dark: #EDE8DC;
+}
+
+html { scroll-behavior: smooth; }
+
+body { font-family: 'Inter', system-ui, sans-serif; }
+
+/* =====================
+   Navbar
+   ===================== */
+#navbar {
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+}
+#navbar.scrolled {
+  background-color: rgba(8, 15, 26, 0.97) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* Mobile menu */
+#mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.35s ease, opacity 0.3s ease;
+}
+#mobile-menu.open {
+  max-height: 480px;
+  opacity: 1;
+}
+
+/* =====================
+   Hero
+   ===================== */
+.hero-bg {
+  background: linear-gradient(135deg, #080F1A 0%, #0F1B2D 55%, #1a2e4a 100%);
+}
+.hero-grid-overlay {
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(201,168,76,0.06) 70px, rgba(201,168,76,0.06) 71px),
+    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(201,168,76,0.06) 70px, rgba(201,168,76,0.06) 71px);
+}
+
+/* =====================
+   Scroll Reveal
+   ===================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+
+/* =====================
+   Fade-in-up (hero immediate)
+   ===================== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in-1 { animation: fadeInUp 0.7s ease both; animation-delay: 0.05s; }
+.fade-in-2 { animation: fadeInUp 0.7s ease both; animation-delay: 0.2s; }
+.fade-in-3 { animation: fadeInUp 0.7s ease both; animation-delay: 0.35s; }
+.fade-in-4 { animation: fadeInUp 0.7s ease both; animation-delay: 0.5s; }
+
+/* =====================
+   Cards
+   ===================== */
+.card-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(15, 27, 45, 0.14);
+}
+
+/* =====================
+   Icon background
+   ===================== */
+.icon-bg {
+  background-color: rgba(201, 168, 76, 0.1);
+  transition: background-color 0.3s;
+}
+.card-lift:hover .icon-bg {
+  background-color: rgba(201, 168, 76, 0.2);
+}
+
+/* =====================
+   Buttons
+   ===================== */
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--navy-dark);
+  font-weight: 600;
+  transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+.btn-gold:hover {
+  background-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(201, 168, 76, 0.35);
+}
+
+.btn-outline {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  font-weight: 600;
+  transition: background-color 0.25s, color 0.25s, transform 0.2s;
+}
+.btn-outline:hover {
+  background-color: var(--gold);
+  color: var(--navy-dark);
+  transform: translateY(-2px);
+}
+
+.btn-navy {
+  background-color: var(--navy);
+  color: white;
+  font-weight: 600;
+  transition: background-color 0.25s, transform 0.2s;
+}
+.btn-navy:hover {
+  background-color: var(--navy-light);
+  transform: translateY(-2px);
+}
+
+/* =====================
+   Gold decorations
+   ===================== */
+.gold-bar {
+  display: block;
+  width: 56px;
+  height: 3px;
+  background-color: var(--gold);
+  border-radius: 2px;
+  margin-top: 14px;
+}
+.gold-bar-center {
+  display: block;
+  width: 56px;
+  height: 3px;
+  background-color: var(--gold);
+  border-radius: 2px;
+  margin: 14px auto 0;
+}
+
+/* =====================
+   Page Header
+   ===================== */
+.page-header {
+  background: linear-gradient(135deg, #080F1A 0%, #0F1B2D 60%, #1a2e4a 100%);
+  position: relative;
+  overflow: hidden;
+}
+.page-header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(201,168,76,0.04) 70px, rgba(201,168,76,0.04) 71px),
+    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(201,168,76,0.04) 70px, rgba(201,168,76,0.04) 71px);
+  pointer-events: none;
+}
+
+/* =====================
+   Lawyer Cards
+   ===================== */
+.lawyer-avatar {
+  background: linear-gradient(135deg, #1E3050 0%, #0F1B2D 100%);
+  position: relative;
+  overflow: hidden;
+}
+.lawyer-avatar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(201,168,76,0.12) 0%, transparent 65%);
+}
+
+/* =====================
+   Form inputs
+   ===================== */
+.form-input {
+  transition: border-color 0.25s, box-shadow 0.25s;
+  border: 1.5px solid #D1C9B8;
+  background-color: #FDFCF9;
+}
+.form-input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
+}
+
+/* =====================
+   Leaflet Map
+   ===================== */
+#map {
+  z-index: 1;
+  border-radius: 8px;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 6px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15) !important;
+}
+
+/* =====================
+   Expertise card
+   ===================== */
+.expertise-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s;
+}
+.expertise-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(15, 27, 45, 0.12);
+  border-color: var(--gold) !important;
+}
+.expertise-card:hover .expertise-icon {
+  color: var(--navy);
+  background-color: var(--gold);
+}
+.expertise-icon {
+  color: var(--gold);
+  background-color: rgba(201, 168, 76, 0.1);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* =====================
+   Scroll indicator pulse
+   ===================== */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0) translateX(-50%); }
+  50%       { transform: translateY(8px) translateX(-50%); }
+}
+.scroll-indicator { animation: bounce 2s ease-in-out infinite; }
+

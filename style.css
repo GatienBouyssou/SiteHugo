@@ -5,8 +5,8 @@
   --navy: #0F1B2D;
   --navy-light: #1E3050;
   --navy-dark: #080F1A;
-  --gold: #C9A84C;
-  --gold-light: #DFC078;
+  --gold: #d96b1f;
+  --gold-light: #e8854a;
   --cream: #F8F5EE;
   --cream-dark: #EDE8DC;
 }
@@ -47,8 +47,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 }
 .hero-grid-overlay {
   background-image:
-    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(201,168,76,0.06) 70px, rgba(201,168,76,0.06) 71px),
-    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(201,168,76,0.06) 70px, rgba(201,168,76,0.06) 71px);
+    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(217,107,31,0.06) 70px, rgba(217,107,31,0.06) 71px),
+    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(217,107,31,0.06) 70px, rgba(217,107,31,0.06) 71px);
 }
 
 /* =====================
@@ -96,11 +96,11 @@ body { font-family: 'Inter', system-ui, sans-serif; }
    Icon background
    ===================== */
 .icon-bg {
-  background-color: rgba(201, 168, 76, 0.1);
+  background-color: rgba(217, 107, 31, 0.1);
   transition: background-color 0.3s;
 }
 .card-lift:hover .icon-bg {
-  background-color: rgba(201, 168, 76, 0.2);
+  background-color: rgba(217, 107, 31, 0.2);
 }
 
 /* =====================
@@ -115,7 +115,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 .btn-gold:hover {
   background-color: var(--gold-light);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(201, 168, 76, 0.35);
+  box-shadow: 0 6px 20px rgba(217, 107, 31, 0.35);
 }
 
 .btn-outline {
@@ -174,8 +174,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
   position: absolute;
   inset: 0;
   background-image:
-    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(201,168,76,0.04) 70px, rgba(201,168,76,0.04) 71px),
-    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(201,168,76,0.04) 70px, rgba(201,168,76,0.04) 71px);
+    repeating-linear-gradient(0deg, transparent, transparent 70px, rgba(217,107,31,0.04) 70px, rgba(217,107,31,0.04) 71px),
+    repeating-linear-gradient(90deg, transparent, transparent 70px, rgba(217,107,31,0.04) 70px, rgba(217,107,31,0.04) 71px);
   pointer-events: none;
 }
 
@@ -191,7 +191,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 30% 30%, rgba(201,168,76,0.12) 0%, transparent 65%);
+  background: radial-gradient(circle at 30% 30%, rgba(217,107,31,0.12) 0%, transparent 65%);
 }
 
 /* =====================
@@ -205,7 +205,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 .form-input:focus {
   outline: none;
   border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
+  box-shadow: 0 0 0 3px rgba(217, 107, 31, 0.15);
 }
 
 /* =====================
@@ -237,7 +237,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 }
 .expertise-icon {
   color: var(--gold);
-  background-color: rgba(201, 168, 76, 0.1);
+  background-color: rgba(217, 107, 31, 0.1);
   transition: background-color 0.3s, color 0.3s;
 }
 
